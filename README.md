@@ -410,3 +410,15 @@ checkout. The live webcam stream was confirmed rendering in Live Monitoring.
 
 YOLO11n weights © Ultralytics (AGPL-3.0). Fonts: Inter and JetBrains Mono (OFL, self-hosted
 via Fontsource). Icons: Lucide (ISC). All product art and the KORTEX mark are original.
+
+## 15. Team
+
+Built by **Team CIA TRIAD** for the Everseen Computer Vision AI Hackathon:
+
+| Member | GitHub |
+|---|---|
+| Abhijeet | |
+| Shreejoy Bikalp | [@Ctrl-Joy](https://github.com/Ctrl-Joy) |
+| Himanshu | [@himanshuu804](https://github.com/himanshuu804) |
+
+Originally developed in [Ctrl-Joy/kortex.ai](https://github.com/Ctrl-Joy/kortex.ai).
